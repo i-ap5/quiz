@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Position report is required to be given when",
+    "options": [
+      "Crossing an FIR",
+      "Over a compulsory reporting point",
+      "if so required by ATC",
+      "all are correct"
+    ],
+    "answer": "all are correct"
+  },
+  {
+    "question": "Aerodrome data and facilities are given in",
+    "options": [
+      "Aeradio",
+      "AIP",
+      "Notams",
+      "AIRACs"
+    ],
+    "answer": "AIP"
+  },
+  {
+    "question": "An aircraft is following a track of 179º (M) on a VFR plan. The choice of flight levels available to the pilot are:",
+    "options": [
+      "50,70,90,150,170,190,210,230,250,270,290",
+      "55,75,95,155,175,195,215,235,255,275,295",
+      "50,70,90,110,130,160,180,200,220,240,260,280",
+      "55, 75, 95, 115, 135, 155, 175, 195, 215, 235, 255, 275"
+    ],
+    "answer": "55, 75, 95, 115, 135, 155, 175, 195, 215, 235, 255, 275"
+  },
+  {
+    "question": "A horizontal red square panel with one yellow diagonal means:",
+    "options": [
+      "Do not land for the time being",
+      "Landings Prohibited",
+      "Aircraft are to land Take off & Taxi on runways and taxi ways only",
+      "Special precaution while landing should be taken because of the bad state of the Maneuvering area"
+    ],
+    "answer": "Special precaution while landing should be taken because of the bad state of the Maneuvering area"
+  },
+  {
+    "question": "Above flight level 290 the minimum vertical separation between aircraft on reciprocal tracks in RVSM area is",
+    "options": [
+      "1000 feet up to F410",
+      "2000 feet up to F410",
+      "4000 feet up to F460",
+      "5000 feet up to F460"
+    ],
+    "answer": "1000 feet up to F410"
+  },
+  {
+    "question": "Wake turbulence separation minima for Take off, if a light aircraft is to take off behind a heavy or a medium aircraft is:",
+    "options": [
+      "2 minutes",
+      "3 minutes",
+      "5 minutes",
+      "Non of the above"
+    ],
+    "answer": "2 minutes"
+  },
+  {
+    "question": "All flights above_________ flight levels are to be cleared IFR irrespective of weather Conditions",
+    "options": [
+      "F 280",
+      "F 150",
+      "F 140",
+      "F 100"
+    ],
+    "answer": "F 150"
+  },
+  {
+    "question": "If there is a temporary change in the aeronautical services it is intimated through",
+    "options": [
+      "AIP",
+      "AIC",
+      "NOTAM",
+      "AIRAC"
+    ],
+    "answer": "NOTAM"
+  }
+]
